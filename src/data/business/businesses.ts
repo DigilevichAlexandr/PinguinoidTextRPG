@@ -1,0 +1,68 @@
+import type { BusinessDefinition } from '../../types/business'
+
+export const BUSINESS_DEFINITIONS: BusinessDefinition[] = [
+  {
+    id: 'farm',
+    name: 'Ферма бататов',
+    description: 'Классика. Сажаем, поливаем, продаём. Основа империи.',
+    emoji: '🌾',
+    openCost: 60,
+    upgradeCost: 45,
+    maxLevel: 5,
+    dailyUpkeep: 6,
+    baseIncome: 14,
+    workersPerLevel: 1,
+  },
+  {
+    id: 'bar',
+    name: 'Бар Пингвиноидов',
+    description: 'Коктейли с бататом, музыка и грусть. Постоянные клиенты из Союза Мусорщиков.',
+    emoji: '🍸',
+    openCost: 130,
+    upgradeCost: 80,
+    maxLevel: 4,
+    dailyUpkeep: 16,
+    baseIncome: 28,
+    workersPerLevel: 2,
+  },
+  {
+    id: 'ai-batat',
+    name: 'Производство Ай-Бататов',
+    description: 'Нейросети анализируют вкус батата. МК пытается купить патент.',
+    emoji: '🤖',
+    openCost: 220,
+    upgradeCost: 120,
+    maxLevel: 4,
+    dailyUpkeep: 28,
+    baseIncome: 45,
+    workersPerLevel: 2,
+  },
+  {
+    id: 'delivery',
+    name: 'Доставка бататов',
+    description: 'Батат за 30 минут или батат бесплатно. Голуби не в счёт.',
+    emoji: '🛵',
+    openCost: 160,
+    upgradeCost: 90,
+    maxLevel: 4,
+    dailyUpkeep: 20,
+    baseIncome: 32,
+    workersPerLevel: 2,
+  },
+  {
+    id: 'space-export',
+    name: 'Космический экспорт бататов',
+    description: 'Батат на орбиту. Комплекс одобряет. Морковка — нет.',
+    emoji: '🚀',
+    openCost: 450,
+    upgradeCost: 200,
+    maxLevel: 3,
+    dailyUpkeep: 45,
+    baseIncome: 75,
+    workersPerLevel: 3,
+  },
+]
+
+export const BUSINESSES_BY_ID = Object.fromEntries(
+  BUSINESS_DEFINITIONS.map((b) => [b.id, b]),
+) as Record<string, BusinessDefinition>
